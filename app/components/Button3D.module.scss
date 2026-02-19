@@ -1,0 +1,40 @@
+.button{
+    cursor: pointer;
+    font-size: 16px;
+    padding: 10px 20px;
+    width: auto;
+    background: white;
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 20px;
+}
+
+.button3d-top {
+    position: relative;
+    z-index: 3;
+    color: #E542B2;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.button3d-top:hover {
+    color: white;
+    background: #E542B2;
+}
+
+.button3d-middle {
+    position: absolute;
+    z-index: 2;
+    color: #2E6A99;
+    left: 6px;
+    top: 6px;
+    background: #2E6A99;
+}
+.button3d-bottom {
+    position: absolute;
+    z-index: 1;
+    color: #E542B2;
+    left: 8px;
+    top: 12px;
+    background: #E542B2;
+}

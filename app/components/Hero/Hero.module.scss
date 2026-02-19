@@ -1,0 +1,22 @@
+.heroContainer {
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    justify-content: flex-end;
+
+
+
+}
+
+.textWrapper {
+  flex: 2;
+
+}
+
+.imageWrapper {
+  flex: 1;
+  align-self: flex-end;
+  margin-top: 20px;
+
+}
+

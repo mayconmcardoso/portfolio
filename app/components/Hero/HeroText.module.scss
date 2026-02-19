@@ -1,0 +1,65 @@
+.textGroup {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    position: relative;
+    z-index: 1;
+    margin-top: 20%;
+}
+.heroTitle{
+    font-size: 66px;
+    font-weight: bold;
+    color: white;
+    z-index: 3;
+    position: relative;
+}
+
+.heroTitle2{
+    font-size: 66px;
+    font-weight: bold;
+    color: #2E6A99;
+    margin-top:-92px;
+    margin-left: 3px;
+    z-index: 2;
+    position: relative;
+    
+}
+
+.heroTitle3{
+    font-size: 66px;
+    font-weight: bold;
+    color: #E542B2;
+    position: relative;
+    margin-top:-92px;
+    margin-left: 6px;
+}
+
+
+.heroSubtitle {
+    font-size: 38px;
+    color: white;
+    z-index: 3;
+    position: relative;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.heroSubtitle2 {
+    font-size: 38px;
+    color: #2E6A99;
+    margin-top: -53px;
+    margin-left: 2px;
+    z-index: 2;
+    position: relative;
+    font-weight: bold;
+}
+
+.heroSubtitle3 {
+    font-size: 38px;
+    color: #E542B2;
+    position: relative;
+    font-weight: bold;
+    margin-top:-54px;
+    margin-left:4px;
+}
