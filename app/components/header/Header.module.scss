@@ -1,0 +1,26 @@
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.links ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+.links li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 12px;
+    transition: color 0.2s;
+    font-family: 'Orbitron', Arial, Helvetica, sans-serif;
+    font-style: bold;
+}
+.links li a:hover {
+    color: #921991;
+}
